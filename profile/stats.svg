@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kuba Andr&#253;sek&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 449, Total Commits  (last year) : 1735, Total PRs: 269, Total Issues: 139, Contributed to (last year): 29</desc>
+        <desc id="descId">Total Stars Earned: 455, Total Commits  (last year) : 1747, Total PRs: 270, Total Issues: 139, Contributed to (last year): 29</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 28.720042784548877;
+        stroke-dashoffset: 28.58837173081555;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >449</text>
+      >455</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >269</text>
+      >270</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
